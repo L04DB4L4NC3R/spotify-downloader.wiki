@@ -27,3 +27,10 @@ make run
 make kill
 ```
 
+`Note`: for MacOS, use homebrew to install pre-requisites:
+
+```sh
+brew install protobuf ffmpeg
+pip3 install youtube-dl
+export PATH=$PATH:~/.local/bin
+```
